@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@savingsatoshi/bech32js": "^1.0.1"
+  }
+}
